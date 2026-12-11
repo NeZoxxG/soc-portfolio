@@ -1,4 +1,4 @@
-# 🛡️ SOC Write-ups
+# 🛡️ SOC Portfolio
 
 ![role](https://img.shields.io/badge/target%20role-SOC%20Analyst-0E75B6?style=flat-square)
 ![cases](https://img.shields.io/badge/cases-1-2EA44F?style=flat-square)
@@ -10,7 +10,7 @@ Investigations of SOC alerts from training platforms, written up step by step fr
 
 | # | Case | Write-up |
 |:-:|---|---|
-| 01 | Phishing | [EN](write-ups/thm-soc-phishing-01/alert-8816-en.md) · [RU](write-ups/thm-soc-phishing-01/alert-8816-ru.md) |
+| 01 | Phishing | [EN](write-ups/phishing/alert-8816-en.md) · [RU](write-ups/phishing/alert-8816-ru.md) |
 
 ## 🧰 Tools
 
@@ -23,5 +23,5 @@ Investigations of SOC alerts from training platforms, written up step by step fr
 
 ```
 write-ups/
-└── thm-soc-phishing-01/
+└── phishing/
 ```
