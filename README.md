@@ -10,7 +10,7 @@ Investigations of SOC alerts from training platforms, written up step by step fr
 
 | # | Case | Write-up |
 |:-:|---|---|
-| 01 | Phishing | [EN](write-ups/phishing/alert-8816-en.md) · [RU](write-ups/phishing/alert-8816-ru.md) |
+| 01 | Phishing | [EN](write-ups/phishing/case-01/alert-8816-en.md) · [RU](write-ups/phishing/case-01/alert-8816-ru.md) |
 
 ## 🧰 Tools
 
@@ -24,4 +24,8 @@ Investigations of SOC alerts from training platforms, written up step by step fr
 ```
 write-ups/
 └── phishing/
+    └── case-01/
+        ├── alert-8816-en.md
+        ├── alert-8816-ru.md
+        └── screenshots/
 ```
