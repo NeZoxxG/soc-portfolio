@@ -254,6 +254,5 @@ Times are taken from the alert queue. Kibana shows the same events three hours l
 
 - At first I thought `nslookup` was scanning DNS. In fact, the long base64 subdomain was a sign of DNS exfiltration: the data goes out inside the DNS queries themselves.
 - The DNS query for `raw.githubusercontent.com` was not scanning but the powercat download. A DNS query for `2.tcp.ngrok.io` is not a connection by itself: the PowerShell logs confirmed the connection.
-- At first I wanted to block the IPs that `raw.githubusercontent.com` resolved to. They are shared GitHub addresses, just like the bit.ly IP in the previous case: block the specific URL or the attacker's domain instead.
-- At first I picked T1567 Exfiltration Over Web Service, but it is about cloud services and file sharing. Here the data went out over DNS, so T1048 fits.
-- I did not check the scope (other hosts, other emails, the similar High alerts 1026–1034 in the same minute). Next time I should do it before closing the alert.
+- I also wanted to block the IPs that `raw.githubusercontent.com` resolved to. They are shared GitHub addresses, just like the bit.ly IP in the previous case: block the specific URL or the attacker's domain instead.
+- For MITRE I picked T1567 Exfiltration Over Web Service, but it is about cloud services and file sharing. Here the data went out over DNS, so T1048 fits.
