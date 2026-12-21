@@ -174,6 +174,8 @@ Times are taken from the alert queue. Kibana shows the same events three hours l
 
 ## Lessons learned
 
+After the investigation and the write-up, I reviewed my analysis with an AI assistant. It pointed out the mistakes listed below.
+
 - Checking SPF, DMARC and DKIM with online services gives almost nothing in the simulator because the domains are made up. In real work these checks are read from the email headers (`Authentication-Results`).
 - An email alert does not need the host IP: scope and replies are checked in the email logs by sender and recipient.
 - A delivered email is not a reason to escalate on its own. Escalation is needed when there are signs that the attack worked: a reply, a clicked link, an opened attachment.
